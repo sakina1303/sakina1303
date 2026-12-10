@@ -13,11 +13,11 @@
   </a>
 </p>
 
-<a href="#about"><img src="./assets/nav-about.svg" alt="About" /></a>
-<a href="#selected-projects"><img src="./assets/nav-projects.svg" alt="Projects" /></a>
-<a href="#toolbox"><img src="./assets/nav-toolbox.svg" alt="Toolbox" /></a>
-<a href="#open-source"><img src="./assets/nav-open-source.svg" alt="Open source" /></a>
-<a href="#lets-connect"><img src="./assets/nav-connect.svg" alt="Connect" /></a>
+<a href="#about"><img src="./assets/nav-about-compact.svg" alt="About" /></a>
+<a href="#selected-projects"><img src="./assets/nav-projects-compact.svg" alt="Projects" /></a>
+<a href="#toolbox"><img src="./assets/nav-toolbox-compact.svg" alt="Toolbox" /></a>
+<a href="#open-source"><img src="./assets/nav-open-source-compact.svg" alt="Open source" /></a>
+<a href="#lets-connect"><img src="./assets/nav-connect-compact.svg" alt="Connect" /></a>
 
 </div>
 
