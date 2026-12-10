@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./assets/hero-product.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
+<img src="./assets/hero-minimal.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=705552&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
@@ -23,15 +23,15 @@
 
 ## About
 
-<img src="./assets/about.svg" alt="Sakina builds across engineering, AI, and design" width="100%" />
+<img src="./assets/about-silver.svg" alt="Sakina builds across engineering, AI, and design" width="100%" />
 
 > Curious about the possibilities. Particular about the details. Focused on making things work.
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-silver.svg" alt="" width="100%" />
 
 ## Selected projects
 
-<img src="./assets/projects.svg" alt="Mobile, developer tools, AI, and open source" width="100%" />
+<img src="./assets/projects-silver.svg" alt="Mobile, developer tools, AI, and open source" width="100%" />
 
 <table>
   <tr>
@@ -40,7 +40,7 @@
       <sub>MOBILE APP · REACT NATIVE</sub>
       <p>A gentle space for journaling, moods, habits, and reflection.</p>
       <a href="https://github.com/sakina1303/Aurora">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View Aurora" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View Aurora" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -48,7 +48,7 @@
       <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
       <p>Everyday tools brought into VS Code so you can stay in flow.</p>
       <a href="https://github.com/sakina1303/VS-code-Extension">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View StackMate" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View StackMate" />
       </a>
     </td>
   </tr>
@@ -58,7 +58,7 @@
       <sub>AI PRODUCT · PYTHON</sub>
       <p>Interactive quizzes generated from the topics you want to learn.</p>
       <a href="https://github.com/sakina1303/QuizGenerator">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View QAI" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View QAI" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -66,7 +66,7 @@
       <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
       <p>A simpler way to handle app permissions across platforms.</p>
       <a href="https://github.com/sakina1303/permKit">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View PermKit" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View PermKit" />
       </a>
     </td>
   </tr>
@@ -74,11 +74,11 @@
 
 <p align="center">
   <a href="https://sakina-gilt.vercel.app/#projects">
-    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-C78CA2?style=for-the-badge" alt="Explore more work on my portfolio" />
+    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-85818A?style=for-the-badge" alt="Explore more work on my portfolio" />
   </a>
 </p>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-silver.svg" alt="" width="100%" />
 
 ## Toolbox
 
@@ -88,7 +88,7 @@
 
 <p align="center"><sub>REACT NATIVE · EXPO · FASTAPI · TAURI · GENERATIVE AI</sub></p>
 
-<img src="./assets/divider.svg" alt="" width="100%" />
+<img src="./assets/divider-silver.svg" alt="" width="100%" />
 
 ## Open source
 
