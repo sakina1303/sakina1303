@@ -127,10 +127,8 @@
 ## GitHub activity
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakina1303&theme=default&title_color=8B7A87&text_color=4D3B3D&bg_color=FCFCFD&border_color=E1E1E6&icon_color=C78CA2&chart_color=C78CA2#gh-light-mode-only" alt="GitHub stats" width="42%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakina1303&theme=default&title_color=DDA9BC&text_color=F3EDF1&bg_color=202129&border_color=55545E&icon_color=DDA9BC&chart_color=DDA9BC#gh-dark-mode-only" alt="GitHub stats" width="42%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sakina1303&theme=default&title_color=8B7A87&text_color=4D3B3D&bg_color=FCFCFD&border_color=E1E1E6&icon_color=C78CA2&chart_color=C78CA2#gh-light-mode-only" alt="Top languages by commit" width="42%" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sakina1303&theme=default&title_color=DDA9BC&text_color=F3EDF1&bg_color=202129&border_color=55545E&icon_color=DDA9BC&chart_color=DDA9BC#gh-dark-mode-only" alt="Top languages by commit" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakina1303&theme=default&title_color=8B7A87&text_color=4D3B3D&bg_color=FCFCFD&border_color=E1E1E6&icon_color=C78CA2&chart_color=C78CA2" alt="GitHub stats" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sakina1303&theme=default&title_color=8B7A87&text_color=4D3B3D&bg_color=FCFCFD&border_color=E1E1E6&icon_color=C78CA2&chart_color=C78CA2" alt="Top languages by commit" width="42%" />
 </p>
 
 <div align="center">
