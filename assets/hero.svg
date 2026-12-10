@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Sakina</title>
+  <desc id="desc">A pink animated banner with floating shapes and stars.</desc>
+
+  <defs>
+    <linearGradient id="pink" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFF0F5"></stop>
+      <stop offset="1" stop-color="#FFD1E1"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#pink)"></rect>
+
+  <circle cx="1030" cy="145" r="82" fill="#F8BBD0" opacity=".7">
+    <animate attributeName="r" values="78;88;78" dur="5s" repeatCount="indefinite"></animate>
+  </circle>
+
+  <circle cx="1030" cy="145" r="52" fill="#F472B6" opacity=".65">
+    <animate attributeName="r" values="52;45;52" dur="5s" repeatCount="indefinite"></animate>
+  </circle>
+
+  <path d="M930 148 C985 65 1075 225 1130 145" fill="none" stroke="#B94E7B" stroke-width="3" stroke-dasharray="7 10" opacity=".7">
+    <animate attributeName="stroke-dashoffset" values="0;68" dur="4s" repeatCount="indefinite"></animate>
+  </path>
+
+  <text x="70" y="78" fill="#B94E7B" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="5">
+    HELLO, I'M
+  </text>
+
+  <text x="64" y="188" fill="#612F45" font-family="Arial, sans-serif" font-size="112" font-weight="800" letter-spacing="-6">
+    Sakina.
+  </text>
+
+  <text x="72" y="235" fill="#8D526C" font-family="Arial, sans-serif" font-size="21">
+    I like making ideas useful.
+  </text>
+
+  <text x="825" y="73" fill="#E86A9B" font-size="36">✦
+    <animate attributeName="opacity" values=".25;1;.25" dur="2.3s" repeatCount="indefinite"></animate>
+  </text>
+
+  <text x="1110" y="245" fill="#B94E7B" font-size="27">✳
+    <animate attributeName="opacity" values="1;.25;1" dur="3.1s" repeatCount="indefinite"></animate>
+  </text>
+
+  <path d="M92 265 Q112 250 132 265 T172 265" fill="none" stroke="#E86A9B" stroke-width="4" stroke-linecap="round"></path>
+</svg>
