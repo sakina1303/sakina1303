@@ -13,9 +13,9 @@
       <stop offset="1" stop-color="#2B2C35"/>
     </linearGradient>
     <linearGradient id="top-wave" x2="1">
-      <stop offset="0" stop-color="#473845"/>
-      <stop offset=".5" stop-color="#8F6A7C"/>
-      <stop offset="1" stop-color="#473845"/>
+      <stop offset="0" stop-color="#775367"/>
+      <stop offset=".5" stop-color="#DDA9BC"/>
+      <stop offset="1" stop-color="#775367"/>
     </linearGradient>
     <linearGradient id="rose" x2="1">
       <stop offset="0" stop-color="#E0A7BD"/>
