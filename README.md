@@ -10,15 +10,15 @@
   <img src="./assets/typing-gradient.svg#gh-light-mode-only" alt="I build things people can use" width="68%" height="52" />
   <img src="./assets/typing-gradient-dark.svg#gh-dark-mode-only" alt="I build things people can use" width="68%" height="52" />
   <a href="https://sakina-gilt.vercel.app/">
-    <img src="./assets/button-view-portfolio-square.svg#gh-light-mode-only" alt="View portfolio" height="36" /><img src="./assets/button-view-portfolio-square-dark.svg#gh-dark-mode-only" alt="View portfolio" height="36" />
+    <img src="./assets/button-view-portfolio-square.svg" alt="View portfolio" height="36" />
   </a>
 </p>
 
-<a href="#about"><img src="./assets/nav-about-compact.svg#gh-light-mode-only" alt="About" /><img src="./assets/nav-about-compact-dark.svg#gh-dark-mode-only" alt="About" /></a>
-<a href="#selected-projects"><img src="./assets/nav-projects-compact.svg#gh-light-mode-only" alt="Projects" /><img src="./assets/nav-projects-compact-dark.svg#gh-dark-mode-only" alt="Projects" /></a>
-<a href="#toolbox"><img src="./assets/nav-toolbox-compact.svg#gh-light-mode-only" alt="Toolbox" /><img src="./assets/nav-toolbox-compact-dark.svg#gh-dark-mode-only" alt="Toolbox" /></a>
-<a href="#open-source"><img src="./assets/nav-open-source-compact.svg#gh-light-mode-only" alt="Open source" /><img src="./assets/nav-open-source-compact-dark.svg#gh-dark-mode-only" alt="Open source" /></a>
-<a href="#lets-connect"><img src="./assets/nav-connect-compact.svg#gh-light-mode-only" alt="Connect" /><img src="./assets/nav-connect-compact-dark.svg#gh-dark-mode-only" alt="Connect" /></a>
+<a href="#about"><img src="./assets/nav-about-compact.svg" alt="About" /></a>
+<a href="#selected-projects"><img src="./assets/nav-projects-compact.svg" alt="Projects" /></a>
+<a href="#toolbox"><img src="./assets/nav-toolbox-compact.svg" alt="Toolbox" /></a>
+<a href="#open-source"><img src="./assets/nav-open-source-compact.svg" alt="Open source" /></a>
+<a href="#lets-connect"><img src="./assets/nav-connect-compact.svg" alt="Connect" /></a>
 
 </div>
 
@@ -41,7 +41,7 @@
       <sub>MOBILE APP · REACT NATIVE</sub>
       <p>A gentle space for journaling, moods, habits, and reflection.</p>
       <a href="https://github.com/sakina1303/Aurora">
-        <img src="./assets/button-view-project-square.svg#gh-light-mode-only" alt="View Aurora" /><img src="./assets/button-view-project-square-dark.svg#gh-dark-mode-only" alt="View Aurora" />
+        <img src="./assets/button-view-project-square.svg" alt="View Aurora" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -49,7 +49,7 @@
       <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
       <p>Everyday tools brought into VS Code so you can stay in flow.</p>
       <a href="https://github.com/sakina1303/VS-code-Extension">
-        <img src="./assets/button-view-project-square.svg#gh-light-mode-only" alt="View StackMate" /><img src="./assets/button-view-project-square-dark.svg#gh-dark-mode-only" alt="View StackMate" />
+        <img src="./assets/button-view-project-square.svg" alt="View StackMate" />
       </a>
     </td>
   </tr>
@@ -59,7 +59,7 @@
       <sub>AI PRODUCT · PYTHON</sub>
       <p>Interactive quizzes generated from the topics you want to learn.</p>
       <a href="https://github.com/sakina1303/QuizGenerator">
-        <img src="./assets/button-view-project-square.svg#gh-light-mode-only" alt="View QAI" /><img src="./assets/button-view-project-square-dark.svg#gh-dark-mode-only" alt="View QAI" />
+        <img src="./assets/button-view-project-square.svg" alt="View QAI" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -67,7 +67,7 @@
       <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
       <p>A simpler way to handle app permissions across platforms.</p>
       <a href="https://github.com/sakina1303/permKit">
-        <img src="./assets/button-view-project-square.svg#gh-light-mode-only" alt="View PermKit" /><img src="./assets/button-view-project-square-dark.svg#gh-dark-mode-only" alt="View PermKit" />
+        <img src="./assets/button-view-project-square.svg" alt="View PermKit" />
       </a>
     </td>
   </tr>
@@ -75,7 +75,7 @@
 
 <p align="center">
   <a href="https://sakina-gilt.vercel.app/#projects">
-    <img src="./assets/button-explore-square.svg#gh-light-mode-only" alt="Explore more work on my portfolio" /><img src="./assets/button-explore-square-dark.svg#gh-dark-mode-only" alt="Explore more work on my portfolio" />
+    <img src="./assets/button-explore-square.svg" alt="Explore more work on my portfolio" />
   </a>
 </p>
 
@@ -139,9 +139,9 @@
 
 Have something interesting in mind? I’d love to hear about it.
 
-<a href="mailto:sakena1303@gmail.com"><img src="./assets/button-email-square.svg#gh-light-mode-only" alt="Email" /><img src="./assets/button-email-square-dark.svg#gh-dark-mode-only" alt="Email" /></a>
-<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="./assets/button-linkedin-square.svg#gh-light-mode-only" alt="LinkedIn" /><img src="./assets/button-linkedin-square-dark.svg#gh-dark-mode-only" alt="LinkedIn" /></a>
-<a href="https://sakina-gilt.vercel.app/"><img src="./assets/button-portfolio-square.svg#gh-light-mode-only" alt="Portfolio" /><img src="./assets/button-portfolio-square-dark.svg#gh-dark-mode-only" alt="Portfolio" /></a>
+<a href="mailto:sakena1303@gmail.com"><img src="./assets/button-email-square.svg" alt="Email" /></a>
+<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="./assets/button-linkedin-square.svg" alt="LinkedIn" /></a>
+<a href="https://sakina-gilt.vercel.app/"><img src="./assets/button-portfolio-square.svg" alt="Portfolio" /></a>
 
 <img src="./assets/footer.svg#gh-light-mode-only" alt="Sakina — made with curiosity" width="100%" /><img src="./assets/footer-dark.svg#gh-dark-mode-only" alt="Sakina — made with curiosity" width="100%" />
 
