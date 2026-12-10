@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 245" role="img" aria-labelledby="title desc">
+  <title id="title">About Sakina</title>
+  <desc id="desc">Computer Science student specializing in AI and ML. Building web and mobile experiences, AI tools, and developer utilities across engineering, product, and design.</desc>
+
+  <rect width="1100" height="245" rx="18" fill="#FFF1F6"/>
+  <rect width="8" height="245" rx="4" fill="#D77199"/>
+
+  <!-- Main introduction -->
+  <text x="42" y="42" fill="#B84F7B" font-family="Arial, sans-serif"
+        font-size="15" font-weight="700" letter-spacing="3">
+    COMPUTER SCIENCE · AI &amp; ML
+  </text>
+
+  <text x="40" y="103" fill="#61384B" font-family="Georgia, serif"
+        font-size="43" font-weight="700">
+    I turn ideas into
+  </text>
+  <text x="40" y="153" fill="#61384B" font-family="Georgia, serif"
+        font-size="43" font-weight="700">
+    useful experiences.
+  </text>
+
+  <rect x="42" y="174" width="0" height="4" rx="2" fill="#D77199">
+    <animate attributeName="width" values="0;455;455"
+             keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="42" y="215" fill="#8F5A71" font-family="Arial, sans-serif"
+        font-size="17">
+    Engineering · product thinking · thoughtful design
+  </text>
+
+  <!-- Compact focus panel -->
+  <rect x="690" y="24" width="375" height="197" rx="16" fill="#FBE1EB"/>
+
+  <text x="720" y="58" fill="#A94F77" font-family="Arial, sans-serif"
+        font-size="13" font-weight="700" letter-spacing="3">
+    WHAT I BUILD
+  </text>
+
+  <g fill="#61384B" font-family="Arial, sans-serif" font-size="20">
+    <text x="720" y="101">Web &amp; mobile experiences</text>
+    <text x="720" y="144">AI-powered tools</text>
+    <text x="720" y="187">Developer utilities</text>
+  </g>
+
+  <g fill="#D77199">
+    <circle cx="1031" cy="94" r="5"/>
+    <circle cx="1031" cy="137" r="5"/>
+    <circle cx="1031" cy="180" r="5"/>
+  </g>
+</svg>
