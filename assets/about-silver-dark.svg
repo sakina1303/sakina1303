@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 245" role="img" aria-labelledby="title desc">
+  <title id="title">About Sakina</title>
+  <desc id="desc">Computer Science student specializing in AI and ML, building web and mobile experiences, AI tools, and developer utilities.</desc>
+  <defs>
+    <linearGradient id="aboutPaper" x2="1" y2="1">
+      <stop offset="0" stop-color="#202129"/>
+      <stop offset="1" stop-color="#2B2C35"/>
+    </linearGradient>
+    <linearGradient id="silverPanel" x2="1" y2="1">
+      <stop offset="0" stop-color="#282932"/>
+      <stop offset="1" stop-color="#363741"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-20%" width="120%" height="140%">
+      <feDropShadow dx="0" dy="5" stdDeviation="7" flood-color="#111116" flood-opacity=".13"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="245" rx="18" fill="url(#aboutPaper)" filter="url(#softShadow)"/>
+  <rect width="8" height="245" rx="4" fill="#9C8D9C"/>
+
+  <text x="42" y="42" fill="#DDA9BC" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3">COMPUTER SCIENCE · AI &amp; ML</text>
+  <text x="40" y="103" fill="#F3EDF1" font-family="Georgia, serif" font-size="43" font-weight="700">I turn ideas into</text>
+  <text x="40" y="153" fill="#F3EDF1" font-family="Georgia, serif" font-size="43" font-weight="700">useful experiences.</text>
+
+  <rect x="42" y="174" width="0" height="4" rx="2" fill="#DDA9BC">
+    <animate attributeName="width" values="0;455;455"
+      keyTimes="0;.45;1" dur="6s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="42" y="215" fill="#D0C8D0" font-family="Arial, sans-serif" font-size="17">Engineering · product thinking · thoughtful design</text>
+
+  <rect x="690" y="24" width="375" height="197" rx="16" fill="url(#silverPanel)" filter="url(#softShadow)"/>
+  <text x="720" y="58" fill="#DBA7B8" font-family="Arial, sans-serif" font-size="13" font-weight="700" letter-spacing="3">WHAT I BUILD</text>
+  <g fill="#F3EDF1" font-family="Arial, sans-serif" font-size="20">
+    <text x="720" y="101">Web &amp; mobile experiences</text>
+    <text x="720" y="144">AI-powered tools</text>
+    <text x="720" y="187">Developer utilities</text>
+  </g>
+  <g fill="#9C8D9C">
+    <circle cx="1031" cy="94" r="5"/>
+    <circle cx="1031" cy="137" r="5"/>
+    <circle cx="1031" cy="180" r="5"/>
+  </g>
+</svg>

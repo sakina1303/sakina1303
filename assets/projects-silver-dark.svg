@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 68" role="img" aria-labelledby="title">
+  <title id="title">Mobile, developer tools, AI, and open source</title>
+  <defs>
+    <linearGradient id="projectPaper" x2="1" y2="1">
+      <stop offset="0" stop-color="#202129"/>
+      <stop offset="1" stop-color="#2B2C35"/>
+    </linearGradient>
+    <filter id="softShadow" x="-10%" y="-30%" width="120%" height="160%">
+      <feDropShadow dx="0" dy="3" stdDeviation="5" flood-color="#111116" flood-opacity=".12"/>
+    </filter>
+  </defs>
+
+  <rect width="1100" height="68" rx="14" fill="url(#projectPaper)" filter="url(#softShadow)"/>
+
+  <g fill="#D0C8D0" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2">
+    <text x="85" y="40">MOBILE</text>
+    <text x="345" y="40">DEV TOOLS</text>
+    <text x="665" y="40">AI</text>
+    <text x="845" y="40">OPEN SOURCE</text>
+  </g>
+
+  <circle cx="54" cy="34" r="5" fill="#73717D"/>
+  <circle cx="1060" cy="34" r="5" fill="#75717D"/>
+
+  <rect x="75" y="53" width="115" height="4" rx="2" fill="#AAA1AC">
+    <animate attributeName="x" values="75;335;655;835;75" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="115;135;40;175;115" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#AAA1AC;#DDA9BC;#AAA1AC;#DDA9BC;#AAA1AC" dur="10s" repeatCount="indefinite"/>
+  </rect>
+</svg>

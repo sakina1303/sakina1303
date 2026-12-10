@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" role="img" aria-label="">
+  <path d="M25 12H875" stroke="#51525E" stroke-width="2" stroke-linecap="round"/>
+  <path d="M25 12H450" stroke="#A78E9A" stroke-width="2" stroke-linecap="round" opacity=".7"/>
+
+  <circle cx="25" cy="12" r="5" fill="#DDA9BC">
+    <animate attributeName="cx" values="25;875;25" dur="10s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".5;1;.5" dur="10s" repeatCount="indefinite"/>
+  </circle>
+</svg>

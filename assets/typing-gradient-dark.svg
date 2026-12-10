@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="52" viewBox="0 0 680 52" role="img" aria-label="I build things people can use; Curious ideas. Carefully made; Web, AI, and thoughtful design">
+  <defs>
+    <linearGradient id="words" x2="1">
+      <stop offset="0" stop-color="#F0B8CF"/>
+      <stop offset=".55" stop-color="#C7C6D0"/>
+      <stop offset="1" stop-color="#F0B8CF"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#words)" font-family="Arial, sans-serif" font-size="29" font-weight="700" text-anchor="middle">
+    <text x="340" y="36">I build things people can use.
+      <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.28;.34;.94;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="340" y="36" opacity="0">Curious ideas. Carefully made.
+      <animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.31;.36;.61;.67;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+    <text x="340" y="36" opacity="0">Web, AI, and thoughtful design.
+      <animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;.64;.69;.94;1" dur="9s" repeatCount="indefinite"/>
+    </text>
+  </g>
+</svg>
