@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
+  <title id="title">Hi, I'm Sakina</title>
+  <desc id="desc">A left aligned greeting on ivory and silver, with a quiet summary of web, AI, and open source work on the right.</desc>
+  <defs>
+    <linearGradient id="paper" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFDFB"/>
+      <stop offset=".6" stop-color="#F8F8FA"/>
+      <stop offset="1" stop-color="#E9E9ED"/>
+    </linearGradient>
+    <linearGradient id="silver" x2="1">
+      <stop offset="0" stop-color="#EFEFF2"/>
+      <stop offset=".5" stop-color="#DCDCE2"/>
+      <stop offset="1" stop-color="#F4F4F6"/>
+    </linearGradient>
+    <linearGradient id="rose" x2="1">
+      <stop offset="0" stop-color="#D6A8B9"/>
+      <stop offset="1" stop-color="#E8C8D3"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" rx="22" fill="url(#paper)"/>
+  <path d="M0 0H1200V35C945 19 789 54 588 39S202 18 0 43Z" fill="url(#silver)" opacity=".55"/>
+  <path d="M0 276C260 255 429 302 621 277S980 259 1200 278V300H0Z" fill="#E4E3E8" opacity=".68"/>
+  <path d="M0 279C249 263 451 294 615 278S972 260 1200 280" fill="none" stroke="#D7D5DC" stroke-width="2" opacity=".8"/>
+
+  <text x="76" y="65" fill="#8B7A87" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3.5">DEVELOPER · BUILDER · CURIOUS MIND</text>
+  <text x="76" y="118" fill="#68646D" font-family="Arial, sans-serif" font-size="31" font-weight="600">Hi, I’m</text>
+  <text x="68" y="213" fill="#3E3940" font-family="Georgia, serif" font-size="104" font-weight="700" letter-spacing="-4">Sakina.</text>
+  <path d="M75 225C177 213 322 239 436 223" fill="none" stroke="url(#rose)" stroke-width="5" stroke-linecap="round"/>
+  <text x="76" y="262" fill="#666269" font-family="Arial, sans-serif" font-size="19">I build things people can use.</text>
+
+  <path d="M823 89V224" fill="none" stroke="#D1CFD6" stroke-width="2"/>
+  <path d="M823 89V135" fill="none" stroke="#C78CA2" stroke-width="3" stroke-linecap="round"/>
+  <g fill="#6D6871" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="2">
+    <text x="861" y="118">WEB &amp; MOBILE</text>
+    <text x="861" y="164">AI TOOLS</text>
+    <text x="861" y="210">OPEN SOURCE</text>
+  </g>
+  <g stroke="#D5D3D9" stroke-width="2" stroke-linecap="round">
+    <path d="M862 128H1097"/>
+    <path d="M862 174H1097"/>
+    <path d="M862 220H1097"/>
+  </g>
+</svg>

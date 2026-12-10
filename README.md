@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./assets/hero-minimal.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
+<img src="./assets/hero-balanced.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=705552&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
@@ -13,11 +13,11 @@
   </a>
 </p>
 
-<a href="#about"><img src="https://img.shields.io/badge/ABOUT-C78CA2?style=flat-square" alt="About" /></a>
-<a href="#selected-projects"><img src="https://img.shields.io/badge/PROJECTS-C78CA2?style=flat-square" alt="Projects" /></a>
-<a href="#toolbox"><img src="https://img.shields.io/badge/TOOLBOX-C78CA2?style=flat-square" alt="Toolbox" /></a>
-<a href="#open-source"><img src="https://img.shields.io/badge/OPEN_SOURCE-C78CA2?style=flat-square" alt="Open source" /></a>
-<a href="#lets-connect"><img src="https://img.shields.io/badge/CONNECT-C78CA2?style=flat-square" alt="Connect" /></a>
+<a href="#about"><img src="./assets/nav-about.svg" alt="About" /></a>
+<a href="#selected-projects"><img src="./assets/nav-projects.svg" alt="Projects" /></a>
+<a href="#toolbox"><img src="./assets/nav-toolbox.svg" alt="Toolbox" /></a>
+<a href="#open-source"><img src="./assets/nav-open-source.svg" alt="Open source" /></a>
+<a href="#lets-connect"><img src="./assets/nav-connect.svg" alt="Connect" /></a>
 
 </div>
 
@@ -40,7 +40,7 @@
       <sub>MOBILE APP · REACT NATIVE</sub>
       <p>A gentle space for journaling, moods, habits, and reflection.</p>
       <a href="https://github.com/sakina1303/Aurora">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View Aurora" />
+        <img src="./assets/button-view-project.svg" alt="View Aurora" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -48,7 +48,7 @@
       <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
       <p>Everyday tools brought into VS Code so you can stay in flow.</p>
       <a href="https://github.com/sakina1303/VS-code-Extension">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View StackMate" />
+        <img src="./assets/button-view-project.svg" alt="View StackMate" />
       </a>
     </td>
   </tr>
@@ -58,7 +58,7 @@
       <sub>AI PRODUCT · PYTHON</sub>
       <p>Interactive quizzes generated from the topics you want to learn.</p>
       <a href="https://github.com/sakina1303/QuizGenerator">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View QAI" />
+        <img src="./assets/button-view-project.svg" alt="View QAI" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -66,7 +66,7 @@
       <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
       <p>A simpler way to handle app permissions across platforms.</p>
       <a href="https://github.com/sakina1303/permKit">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-85818A?style=flat-square" alt="View PermKit" />
+        <img src="./assets/button-view-project.svg" alt="View PermKit" />
       </a>
     </td>
   </tr>
@@ -74,7 +74,7 @@
 
 <p align="center">
   <a href="https://sakina-gilt.vercel.app/#projects">
-    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-85818A?style=for-the-badge" alt="Explore more work on my portfolio" />
+    <img src="./assets/button-explore.svg" alt="Explore more work on my portfolio" />
   </a>
 </p>
 
@@ -93,8 +93,8 @@
 ## Open source
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hacktoberfest_2024-Finisher-C78CA2?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2024 Finisher" />
-  <img src="https://img.shields.io/badge/Hacktoberfest_2025-Super_Contributor-C78CA2?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2025 Super Contributor" />
+  <img src="./assets/button-hacktoberfest-2024.svg" alt="Hacktoberfest 2024 Finisher" />
+  <img src="./assets/button-hacktoberfest-2025.svg" alt="Hacktoberfest 2025 Super Contributor" />
 </p>
 
 <details>
