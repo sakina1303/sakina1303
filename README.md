@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./assets/hero-tech.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
+<img src="./assets/hero-product.svg" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
 
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=705552&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
