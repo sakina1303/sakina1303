@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-labelledby="title desc">
   <title id="title">Sakina</title>
-  <desc id="desc">An ivory banner with muted rose and warm beige shapes, animated gently around Sakina's name.</desc>
+  <desc id="desc">An ivory banner with Sakina’s name and a gently animated web interface sketch in muted rose and warm beige.</desc>
   <defs>
     <linearGradient id="paper" x2="1" y2="1">
       <stop offset="0" stop-color="#FFFDF8"/>
@@ -20,13 +20,35 @@
   <path d="M1200 0H950C1050 55 1090 110 1200 135Z" fill="url(#warmShade)" opacity=".8"/>
   <path d="M0 270C170 238 285 310 460 280S810 245 1000 280 1130 295 1200 265V300H0Z" fill="#F1D6DF" opacity=".55"/>
 
-  <circle cx="1015" cy="145" r="83" fill="none" stroke="#C78CA2" stroke-width="2" stroke-dasharray="5 10" opacity=".65">
-    <animateTransform attributeName="transform" type="rotate" from="0 1015 145" to="360 1015 145" dur="24s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1015" cy="145" r="53" fill="url(#warmShade)" opacity=".85" filter="url(#softShadow)">
-    <animate attributeName="r" values="50;56;50" dur="5s" repeatCount="indefinite"/>
-  </circle>
-  <circle cx="1015" cy="145" r="14" fill="#C78CA2"/>
+  <!-- A small browser canvas: from an idea to a usable interface. -->
+  <g filter="url(#softShadow)">
+    <rect x="865" y="70" width="272" height="167" rx="15" fill="#FFFDF8" stroke="#E8D7D5" stroke-width="2"/>
+    <path d="M865 85Q865 70 880 70H1122Q1137 70 1137 85V102H865Z" fill="#F1D6DF"/>
+  </g>
+  <circle cx="883" cy="86" r="4" fill="#C78CA2"/>
+  <circle cx="897" cy="86" r="4" fill="#DCC8B7"/>
+  <circle cx="911" cy="86" r="4" fill="#DCC8B7"/>
+  <rect x="941" y="80" width="125" height="12" rx="6" fill="#FFFDF8" opacity=".8"/>
+  <path d="M866 102H1136" stroke="#E8D7D5"/>
+
+  <rect x="882" y="118" width="45" height="102" rx="8" fill="#F6EFE6"/>
+  <rect x="890" y="129" width="29" height="5" rx="2.5" fill="#C78CA2"/>
+  <rect x="890" y="145" width="24" height="4" rx="2" fill="#DCC8B7"/>
+  <rect x="890" y="157" width="28" height="4" rx="2" fill="#DCC8B7"/>
+  <rect x="890" y="169" width="20" height="4" rx="2" fill="#DCC8B7"/>
+
+  <rect x="944" y="119" width="106" height="9" rx="4.5" fill="#705552" opacity=".72"/>
+  <rect x="944" y="136" width="152" height="5" rx="2.5" fill="#DCC8B7"/>
+  <rect x="944" y="148" width="126" height="5" rx="2.5" fill="#E8D7D5"/>
+  <rect x="944" y="168" width="76" height="46" rx="8" fill="#F1D6DF"/>
+  <rect x="1028" y="168" width="91" height="46" rx="8" fill="#F4E9DA"/>
+  <path d="M955 202l17-16 10 8 12-12 15 20" fill="none" stroke="#C78CA2" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="1040" y="180" width="51" height="4" rx="2" fill="#AE7D6B" opacity=".7"/>
+  <rect x="1040" y="190" width="65" height="4" rx="2" fill="#DCC8B7"/>
+
+  <rect x="1040" y="222" width="76" height="7" rx="3.5" fill="#C78CA2">
+    <animate attributeName="width" values="35;76;35" dur="5s" repeatCount="indefinite"/>
+  </rect>
 
   <text x="74" y="78" fill="#A86982" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">DEVELOPER · BUILDER · CURIOUS MIND</text>
   <text x="68" y="190" fill="#4D3B3D" font-family="Georgia, serif" font-size="110" font-weight="700" letter-spacing="-5">Sakina.</text>

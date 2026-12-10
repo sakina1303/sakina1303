@@ -1,5 +1,4 @@
 <p>
-  <img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-C78CA2?style=flat-square" alt="Open to collaborations" />
   <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=C78CA2&style=flat-square" alt="Profile visitors" />
 </p>
 
