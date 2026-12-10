@@ -12,6 +12,11 @@
       <stop offset=".5" stop-color="#DCDCE2"/>
       <stop offset="1" stop-color="#F4F4F6"/>
     </linearGradient>
+    <linearGradient id="top-wave" x2="1">
+      <stop offset="0" stop-color="#FFFDF8"/>
+      <stop offset=".5" stop-color="#F1D6DF"/>
+      <stop offset="1" stop-color="#F8E9ED"/>
+    </linearGradient>
     <linearGradient id="rose" x2="1">
       <stop offset="0" stop-color="#D6A8B9"/>
       <stop offset="1" stop-color="#E8C8D3"/>
@@ -19,7 +24,7 @@
   </defs>
 
   <rect width="1200" height="300" rx="22" fill="url(#paper)"/>
-  <path d="M0 0H1200V35C945 19 789 54 588 39S202 18 0 43Z" fill="url(#silver)" opacity=".55"/>
+  <path d="M0 0H1200V35C945 19 789 54 588 39S202 18 0 43Z" fill="url(#top-wave)" opacity="1"/>
   <path d="M0 276C260 255 429 302 621 277S980 259 1200 278V300H0Z" fill="#E4E3E8" opacity=".68"/>
   <path d="M0 279C249 263 451 294 615 278S972 260 1200 280" fill="none" stroke="#D7D5DC" stroke-width="2" opacity=".8"/>
 
