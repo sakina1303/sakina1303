@@ -1,6 +1,6 @@
 <p>
-  <img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-8B6865?style=flat-square" alt="Open to collaborations" />
-  <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=8B6865&style=flat-square" alt="Profile visitors" />
+  <img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-C78CA2?style=flat-square" alt="Open to collaborations" />
+  <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=C78CA2&style=flat-square" alt="Profile visitors" />
 </p>
 
 <div align="center">
@@ -10,15 +10,15 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=705552&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
   <a href="https://sakina-gilt.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-A87982?style=for-the-badge" alt="View portfolio" height="36" />
+    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-C78CA2?style=for-the-badge" alt="View portfolio" height="36" />
   </a>
 </p>
 
-<a href="#about"><img src="https://img.shields.io/badge/ABOUT-8B6865?style=flat-square" alt="About" /></a>
-<a href="#selected-projects"><img src="https://img.shields.io/badge/PROJECTS-8B6865?style=flat-square" alt="Projects" /></a>
-<a href="#toolbox"><img src="https://img.shields.io/badge/TOOLBOX-8B6865?style=flat-square" alt="Toolbox" /></a>
-<a href="#open-source"><img src="https://img.shields.io/badge/OPEN_SOURCE-8B6865?style=flat-square" alt="Open source" /></a>
-<a href="#lets-connect"><img src="https://img.shields.io/badge/CONNECT-8B6865?style=flat-square" alt="Connect" /></a>
+<a href="#about"><img src="https://img.shields.io/badge/ABOUT-C78CA2?style=flat-square" alt="About" /></a>
+<a href="#selected-projects"><img src="https://img.shields.io/badge/PROJECTS-C78CA2?style=flat-square" alt="Projects" /></a>
+<a href="#toolbox"><img src="https://img.shields.io/badge/TOOLBOX-C78CA2?style=flat-square" alt="Toolbox" /></a>
+<a href="#open-source"><img src="https://img.shields.io/badge/OPEN_SOURCE-C78CA2?style=flat-square" alt="Open source" /></a>
+<a href="#lets-connect"><img src="https://img.shields.io/badge/CONNECT-C78CA2?style=flat-square" alt="Connect" /></a>
 
 </div>
 
@@ -41,7 +41,7 @@
       <sub>MOBILE APP · REACT NATIVE</sub>
       <p>A gentle space for journaling, moods, habits, and reflection.</p>
       <a href="https://github.com/sakina1303/Aurora">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-8B6865?style=flat-square" alt="View Aurora" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View Aurora" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -49,7 +49,7 @@
       <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
       <p>Everyday tools brought into VS Code so you can stay in flow.</p>
       <a href="https://github.com/sakina1303/VS-code-Extension">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-8B6865?style=flat-square" alt="View StackMate" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View StackMate" />
       </a>
     </td>
   </tr>
@@ -59,7 +59,7 @@
       <sub>AI PRODUCT · PYTHON</sub>
       <p>Interactive quizzes generated from the topics you want to learn.</p>
       <a href="https://github.com/sakina1303/QuizGenerator">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-8B6865?style=flat-square" alt="View QAI" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View QAI" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -67,7 +67,7 @@
       <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
       <p>A simpler way to handle app permissions across platforms.</p>
       <a href="https://github.com/sakina1303/permKit">
-        <img src="https://img.shields.io/badge/VIEW_PROJECT-8B6865?style=flat-square" alt="View PermKit" />
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-C78CA2?style=flat-square" alt="View PermKit" />
       </a>
     </td>
   </tr>
@@ -75,7 +75,7 @@
 
 <p align="center">
   <a href="https://sakina-gilt.vercel.app/#projects">
-    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-A87982?style=for-the-badge" alt="Explore more work on my portfolio" />
+    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-C78CA2?style=for-the-badge" alt="Explore more work on my portfolio" />
   </a>
 </p>
 
@@ -94,8 +94,8 @@
 ## Open source
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Hacktoberfest_2024-Finisher-9B6C62?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2024 Finisher" />
-  <img src="https://img.shields.io/badge/Hacktoberfest_2025-Super_Contributor-A87982?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2025 Super Contributor" />
+  <img src="https://img.shields.io/badge/Hacktoberfest_2024-Finisher-C78CA2?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2024 Finisher" />
+  <img src="https://img.shields.io/badge/Hacktoberfest_2025-Super_Contributor-C78CA2?style=for-the-badge&labelColor=705552" alt="Hacktoberfest 2025 Super Contributor" />
 </p>
 
 <details>
@@ -137,9 +137,9 @@
 
 Have something interesting in mind? I’d love to hear about it.
 
-<a href="mailto:sakena1303@gmail.com"><img src="https://img.shields.io/badge/EMAIL-8B6865?style=for-the-badge" alt="Email" /></a>
-<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="https://img.shields.io/badge/LINKEDIN-8B6865?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://sakina-gilt.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-8B6865?style=for-the-badge" alt="Portfolio" /></a>
+<a href="mailto:sakena1303@gmail.com"><img src="https://img.shields.io/badge/EMAIL-C78CA2?style=for-the-badge" alt="Email" /></a>
+<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="https://img.shields.io/badge/LINKEDIN-C78CA2?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://sakina-gilt.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-C78CA2?style=for-the-badge" alt="Portfolio" /></a>
 
 <img src="./assets/footer.svg" alt="Sakina — made with curiosity" width="100%" />
 
