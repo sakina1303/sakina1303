@@ -1,134 +1,146 @@
-<!-- ==================== HEADER ==================== -->   
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=sakina1303&label=Profile%20Views&color=ffb6c1&style=flat-square" alt="Profile views" />
-</p>
-<p align="center" style="display:flex; align-items:center; justify-content:center; gap:20px;">
-<p align="center">
-  <!-- Animated Waving Text in a curvy, visible font -->
-  <img 
-    src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=200&section=header&text=Hey!%20I'm%20Sakina&fontSize=60&animation=fadeIn&font=Pacifico&gradient=ffb6c1,ffc0cb" 
-    alt="Animated Hey! I'm Sakina" 
-  />
-</p>
-   
-<!-- <p align="center">
-  <img src="https://github.githubassets.com/images/icons/emoji/octocat.png" height="150" alt="Octocat" />
-</p> --> 
-
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?lines=Full-Stack+Developer;Open-Source+Contributor;UI/UX+Enthusiast&font=Roboto+Mono&size=28&duration=2000&pause=1000&color=ffb6c1&center=true&width=600" alt="Sliding Text" />
+<p>
+  <img src="https://img.shields.io/badge/OPEN_TO_COLLABORATIONS-F5B5CC?style=flat-square&labelColor=B84F7B" alt="Open to collaborations" />
+  <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=E86A9B&style=flat-square" alt="Profile visitors" />
 </p>
 
+<div align="center">
+
+<img src="./assets/hero.svg" alt="Sakina — developer, builder, curious mind" width="100%" />
+
 <p align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=sakina1303&theme=algolia&no-frame=true&row=1&margin-w=10&margin-h=10" alt="GitHub Trophies for sakina1303" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=B84F7B&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
+  <a href="https://sakina-gilt.vercel.app/">
+    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-B84F7B?style=for-the-badge&labelColor=FCE4ED" alt="View portfolio" height="36" />
   </a>
 </p>
 
+<a href="#about"><img src="https://img.shields.io/badge/ABOUT-C55283?style=flat-square" alt="About" /></a>
+<a href="#selected-projects"><img src="https://img.shields.io/badge/PROJECTS-C55283?style=flat-square" alt="Projects" /></a>
+<a href="#toolbox"><img src="https://img.shields.io/badge/TOOLBOX-C55283?style=flat-square" alt="Toolbox" /></a>
+<a href="#open-source"><img src="https://img.shields.io/badge/OPEN_SOURCE-C55283?style=flat-square" alt="Open source" /></a>
+<a href="#lets-connect"><img src="https://img.shields.io/badge/CONNECT-C55283?style=flat-square" alt="Connect" /></a>
 
-<div style="margin:40px 0;"></div>
+</div>
 
-<!-- ==================== ABOUT ME ==================== -->
-<h2 align="center" style="font-family: 'Poppins', sans-serif; text-shadow: 1px 1px 2px #aaa;">About Me</h2>
+## About
 
-<p align="center" style="max-width:700px; margin:auto; line-height:1.8em; font-family:'Fira Code', monospace; font-size:16px; color:#222; text-shadow: 0.5px 0.5px 1px #ccc;">
-  Currently diving into <strong>Full-Stack Development</strong><br>
-  Passionate about crafting <strong>aesthetic, responsive, and user-friendly interfaces</strong><br>
-  Proficient in <strong>
-    C, C++, Python, HTML, CSS, JavaScript, TypeScript,<br>
-    React, React Native, Vue, Node.js, MySQL, Supabase, etc.
-  </strong><br><br>
-  <strong>Feel free to reach out!</strong><br>
-  <strong>Always eager to learn new technologies</strong><br>
-  <strong>Open to collaborations and projects</strong>
-</p>
+<img src="./assets/about.svg" alt="Sakina builds across engineering, AI, and design" width="100%" />
 
-<div style="height:30px;"></div>
+> Curious about the possibilities. Particular about the details. Focused on making things work.
 
+<img src="./assets/divider.svg" alt="" width="100%" />
 
+## Selected projects
 
-<!-- ==================== CONNECT ==================== -->
-<h2 align="center">Connect with Me</h2>
+<img src="./assets/projects.svg" alt="Mobile, developer tools, AI, and open source" width="100%" />
 
-<p align="center">
-  <a href="https://linkedin.com/in/sakina-farukh-ahemad" target="_blank"><img src="https://skillicons.dev/icons?i=linkedin" width="48" /></a>
-  <a href="https://instagram.com/sakinaa__13" target="_blank"><img src="https://skillicons.dev/icons?i=instagram" width="48" /></a>
-  <a href="https://discord.gg/sakina00080" target="_blank"><img src="https://skillicons.dev/icons?i=discord" width="48" /></a>
-  <a href="mailto:sakena1303@gmail.com" target="_blank"><img src="https://skillicons.dev/icons?i=gmail" width="48" /></a>
-</p>
-
-<div style="margin:40px 0;"></div>
-
-<!-- ==================== TECH STACK ==================== -->
-<h2 align="center">Tech Stack</h2>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,python,html,css,js,ts,react,vue,nodejs,mysql,supabase,tailwind,git,vscode" />
-
-</p>
-
-
-<div style="margin:40px 0;"></div>
-
-<!-- ==================== HACKTOBERFEST ==================== -->
-<h2 align="center">Hacktoberfest</h2>
-
-<p align="center" style="margin-bottom:6px;">
-  Proud <strong>Hacktoberfest 2024 &amp; 2025 Finisher</strong> — <strong>Super Contributor</strong>
-</p>
-
-<p align="center" style="margin-top:6px;">
-  <!-- 2024 badges -->
-  <img src="hack.webp" alt="Hacktoberfest 2024 badge 1" width="110" />
-  <img src="hack1.webp" alt="Hacktoberfest 2024 badge 2" width="110" />
-  <img src="hack2.webp" alt="Hacktoberfest 2024 badge 3" width="110" />
-  <img src="hack3.webp" alt="Hacktoberfest 2024 badge 4" width="110" />
-  <img src="hack4.webp" alt="Hacktoberfest 2024 badge 5" width="110" /> <br/>
-  <!-- 2025 badges -->
-  <img src="lvl0-human.webp" alt="Hacktoberfest 2025 badge 1" width="110" />
-  <img src="lvl1-human.webp" alt="Hacktoberfest 2025 badge 2" width="110" />
-  <img src="lvl2-human.webp" alt="Hacktoberfest 2025 badge 3" width="110" />
-  <img src="lvl3-human.webp" alt="Hacktoberfest 2025 badge 4" width="110" />
-  <img src="eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbWY2NmlrajQwMDAwaWUwNG8xaGRsZGF1IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=.webp" alt="Hacktoberfest 2025 badge 5" width="110" />
-  <img src="lvl5-human.webp" alt="Hacktoberfest 2025 badge 6" width="110" />
-</p>
-
-<p align="center" style="margin-top:10px;">
-  <img src="https://img.shields.io/badge/Hacktoberfest-2025%20%E2%80%A2%20Super%20Contributor-0ea5e9?style=for-the-badge&logo=github" alt="Hacktoberfest 2025 - Super Contributor" />
-</p>
-
-<div style="margin:40px 0;"></div>
-
-<!-- ==================== GITHUB STATS ==================== -->
-<h2 align="center">GitHub Analytics</h2>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>Aurora</strong><br />
+      <sub>MOBILE APP · REACT NATIVE</sub>
+      <p>A gentle space for journaling, moods, habits, and reflection.</p>
+      <a href="https://github.com/sakina1303/Aurora">
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-B84F7B?style=flat-square" alt="View Aurora" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>StackMate</strong><br />
+      <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
+      <p>Everyday tools brought into VS Code so you can stay in flow.</p>
+      <a href="https://github.com/sakina1303/VS-code-Extension">
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-B84F7B?style=flat-square" alt="View StackMate" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>QAI</strong><br />
+      <sub>AI PRODUCT · PYTHON</sub>
+      <p>Interactive quizzes generated from the topics you want to learn.</p>
+      <a href="https://github.com/sakina1303/QuizGenerator">
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-B84F7B?style=flat-square" alt="View QAI" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <strong>PermKit</strong><br />
+      <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
+      <p>A simpler way to handle app permissions across platforms.</p>
+      <a href="https://github.com/sakina1303/permKit">
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-B84F7B?style=flat-square" alt="View PermKit" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sakina1303&show_icons=true&theme=tokyonight&count_private=true&include_all_commits=true" width="48%" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sakina1303&layout=compact&theme=tokyonight" width="41%" alt="Top Languages" />
+  <a href="https://sakina-gilt.vercel.app/#projects">
+    <img src="https://img.shields.io/badge/EXPLORE_MORE_WORK-B84F7B?style=for-the-badge&labelColor=FCE4ED" alt="Explore more work on my portfolio" />
+  </a>
 </p>
-   
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com?user=sakina1303&theme=tokyonight&hide_border=true" width="70%" alt="GitHub Streak" />
-</p>
-   
-<div style="margin:40px 0;"></div>
 
-<!-- ==================== RECENT ACTIVITY ==================== -->
-<h2 align="center">Recent Activity</h2>
+<img src="./assets/divider.svg" alt="" width="100%" />
 
-<!--START_SECTION:activity-->
-<!--END_SECTION:activity-->
+## Toolbox
 
-<div style="margin:40px 0;"></div>
+| Interfaces | Applications & data | Tools |
+| :---: | :---: | :---: |
+| <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,vue,tailwind,figma&perline=5" alt="HTML, CSS, JavaScript, TypeScript, React, Next.js, Vue, Tailwind CSS, Figma" width="260" /> | <img src="https://skillicons.dev/icons?i=python,nodejs,express,flask,mongodb,mysql,supabase,redis&perline=4" alt="Python, Node.js, Express, Flask, MongoDB, MySQL, Supabase, Redis" width="210" /> | <img src="https://skillicons.dev/icons?i=c,cpp,git,vscode&perline=2" alt="C, C++, Git, VS Code" width="110" /> |
 
-<!-- ==================== LIVE DEVELOPER METRICS ==================== -->
-<h2 align="center">Live Developer Metrics</h2>
+<p align="center"><sub>REACT NATIVE · EXPO · FASTAPI · TAURI · GENERATIVE AI</sub></p>
+
+<img src="./assets/divider.svg" alt="" width="100%" />
+
+## Open source
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sakina1303&theme=tokyonight" width="90%" alt="Profile Summary" />
+  <img src="https://img.shields.io/badge/Hacktoberfest_2024-Finisher-D986A9?style=for-the-badge&labelColor=8D4265" alt="Hacktoberfest 2024 Finisher" />
+  <img src="https://img.shields.io/badge/Hacktoberfest_2025-Super_Contributor-F2A9C5?style=for-the-badge&labelColor=8D4265" alt="Hacktoberfest 2025 Super Contributor" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sakina1303&theme=tokyo-night&hide_border=true" width="90%" alt="Activity Graph" />
+<details>
+<summary><strong>View my Hacktoberfest badges</strong></summary>
+
+**2024**
+
+<p>
+  <img src="hack.webp" alt="Hacktoberfest 2024 badge 1" width="85" />
+  <img src="hack1.webp" alt="Hacktoberfest 2024 badge 2" width="85" />
+  <img src="hack2.webp" alt="Hacktoberfest 2024 badge 3" width="85" />
+  <img src="hack3.webp" alt="Hacktoberfest 2024 badge 4" width="85" />
+  <img src="hack4.webp" alt="Hacktoberfest 2024 badge 5" width="85" />
 </p>
+
+**2025**
+
+<p>
+  <img src="lvl0-human.webp" alt="Hacktoberfest 2025 badge 1" width="85" />
+  <img src="lvl1-human.webp" alt="Hacktoberfest 2025 badge 2" width="85" />
+  <img src="lvl2-human.webp" alt="Hacktoberfest 2025 badge 3" width="85" />
+  <img src="lvl3-human.webp" alt="Hacktoberfest 2025 badge 4" width="85" />
+  <img src="eyJidWNrZXQiOiJob2xvcGluLWFzc2V0cyIsImtleSI6ImFzc2V0cy9jbWY2NmlrajQwMDAwaWUwNG8xaGRsZGF1IiwiZWRpdHMiOnsicm90YXRlIjpudWxsfX0=.webp" alt="Hacktoberfest 2025 badge 5" width="85" />
+  <img src="lvl5-human.webp" alt="Hacktoberfest 2025 badge 6" width="85" />
+</p>
+
+</details>
+
+## GitHub activity
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sakina1303&theme=rose_pine" alt="GitHub stats" width="42%" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sakina1303&theme=rose_pine" alt="Top languages by commit" width="42%" />
+</p>
+
+<div align="center">
+
+## Let’s connect
+
+Have something interesting in mind? I’d love to hear about it.
+
+<a href="mailto:sakena1303@gmail.com"><img src="https://img.shields.io/badge/EMAIL-B84F7B?style=for-the-badge" alt="Email" /></a>
+<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="https://img.shields.io/badge/LINKEDIN-B84F7B?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://sakina-gilt.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-B84F7B?style=for-the-badge" alt="Portfolio" /></a>
+
+<img src="./assets/footer.svg" alt="Sakina — made with curiosity" width="100%" />
+
+</div>
