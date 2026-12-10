@@ -1,5 +1,5 @@
 <p>
-  <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=C78CA2&style=flat-square" alt="Profile visitors" />
+  <img align="right" src="https://komarev.com/ghpvc/?username=sakina1303&label=visitors&color=B87891&style=flat-square" alt="Profile visitors" />
 </p>
 
 <div align="center">
@@ -9,7 +9,7 @@
 <p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Space+Grotesk&weight=700&size=29&duration=2700&pause=1100&color=705552&center=true&vCenter=true&width=680&lines=I+build+things+people+can+use.;Curious+ideas.+Carefully+made.;Web%2C+AI%2C+and+thoughtful+design." alt="I build things people can use" width="68%" height="52" />
   <a href="https://sakina-gilt.vercel.app/">
-    <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-C78CA2?style=for-the-badge" alt="View portfolio" height="36" />
+    <img src="./assets/button-view-portfolio-square.svg" alt="View portfolio" height="36" />
   </a>
 </p>
 
@@ -40,7 +40,7 @@
       <sub>MOBILE APP · REACT NATIVE</sub>
       <p>A gentle space for journaling, moods, habits, and reflection.</p>
       <a href="https://github.com/sakina1303/Aurora">
-        <img src="./assets/button-view-project.svg" alt="View Aurora" />
+        <img src="./assets/button-view-project-square.svg" alt="View Aurora" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -48,7 +48,7 @@
       <sub>DEVELOPER TOOL · JAVASCRIPT</sub>
       <p>Everyday tools brought into VS Code so you can stay in flow.</p>
       <a href="https://github.com/sakina1303/VS-code-Extension">
-        <img src="./assets/button-view-project.svg" alt="View StackMate" />
+        <img src="./assets/button-view-project-square.svg" alt="View StackMate" />
       </a>
     </td>
   </tr>
@@ -58,7 +58,7 @@
       <sub>AI PRODUCT · PYTHON</sub>
       <p>Interactive quizzes generated from the topics you want to learn.</p>
       <a href="https://github.com/sakina1303/QuizGenerator">
-        <img src="./assets/button-view-project.svg" alt="View QAI" />
+        <img src="./assets/button-view-project-square.svg" alt="View QAI" />
       </a>
     </td>
     <td width="50%" valign="top">
@@ -66,7 +66,7 @@
       <sub>OPEN-SOURCE UTILITY · REACT NATIVE</sub>
       <p>A simpler way to handle app permissions across platforms.</p>
       <a href="https://github.com/sakina1303/permKit">
-        <img src="./assets/button-view-project.svg" alt="View PermKit" />
+        <img src="./assets/button-view-project-square.svg" alt="View PermKit" />
       </a>
     </td>
   </tr>
@@ -74,7 +74,7 @@
 
 <p align="center">
   <a href="https://sakina-gilt.vercel.app/#projects">
-    <img src="./assets/button-explore.svg" alt="Explore more work on my portfolio" />
+    <img src="./assets/button-explore-square.svg" alt="Explore more work on my portfolio" />
   </a>
 </p>
 
@@ -93,8 +93,8 @@
 ## Open source
 
 <p align="center">
-  <img src="./assets/button-hacktoberfest-2024.svg" alt="Hacktoberfest 2024 Finisher" />
-  <img src="./assets/button-hacktoberfest-2025.svg" alt="Hacktoberfest 2025 Super Contributor" />
+  <img src="./assets/button-hacktoberfest-2024-square.svg" alt="Hacktoberfest 2024 Finisher" />
+  <img src="./assets/button-hacktoberfest-2025-square.svg" alt="Hacktoberfest 2025 Super Contributor" />
 </p>
 
 <details>
@@ -136,9 +136,9 @@
 
 Have something interesting in mind? I’d love to hear about it.
 
-<a href="mailto:sakena1303@gmail.com"><img src="https://img.shields.io/badge/EMAIL-C78CA2?style=for-the-badge" alt="Email" /></a>
-<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="https://img.shields.io/badge/LINKEDIN-C78CA2?style=for-the-badge" alt="LinkedIn" /></a>
-<a href="https://sakina-gilt.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-C78CA2?style=for-the-badge" alt="Portfolio" /></a>
+<a href="mailto:sakena1303@gmail.com"><img src="./assets/button-email-square.svg" alt="Email" /></a>
+<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="./assets/button-linkedin-square.svg" alt="LinkedIn" /></a>
+<a href="https://sakina-gilt.vercel.app/"><img src="./assets/button-portfolio-square.svg" alt="Portfolio" /></a>
 
 <img src="./assets/footer.svg" alt="Sakina — made with curiosity" width="100%" />
 
