@@ -138,7 +138,7 @@
 Have something interesting in mind? I’d love to hear about it.
 
 <a href="mailto:sakena1303@gmail.com"><img src="./assets/button-email-square.svg" alt="Email" /></a>
-<a href="https://linkedin.com/in/sakina-farukh-ahemad"><img src="./assets/button-linkedin-square.svg" alt="LinkedIn" /></a>
+<a href="[https://linkedin.com/in/sakina-farukh-ahemad](https://www.linkedin.com/in/sakina-farukh-ahemad-809b3732b/)"><img src="./assets/button-linkedin-square.svg" alt="LinkedIn" /></a>
 <a href="https://sakina-gilt.vercel.app/"><img src="./assets/button-portfolio-square.svg" alt="Portfolio" /></a>
 
 <img src="./assets/footer.svg#gh-light-mode-only" alt="Sakina — made with curiosity" width="100%" /><img src="./assets/footer-dark.svg#gh-dark-mode-only" alt="Sakina — made with curiosity" width="100%" />
