@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img src="./assets/hero-balanced.svg#gh-light-mode-only" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" /><img src="./assets/hero-balanced-dark.svg#gh-dark-mode-only" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" />
+<img src="./assets/hero-balanced.svg#gh-light-mode-only" alt="Hi, I’m Sakina — developer, builder, curious mind" width="100%" /><img src="./assets/hero-balanced-dark.svg#gh-dark-mode-only" alt="Hey, I’m Sakina — developer, builder, curious mind" width="100%" />
 
 <p align="center">
   <img src="./assets/typing-gradient.svg#gh-light-mode-only" alt="I build things people can use" width="68%" height="52" />
